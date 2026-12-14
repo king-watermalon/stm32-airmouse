@@ -1,0 +1,38 @@
+# Keil MDK / ARMCC 构建产物（源码与 .uvprojx 必须提交，以下不提交）
+Objects/
+Listings/
+DebugConfig/
+RTE/
+*.uvoptx
+*.uvguix.*
+*.dep
+*.crf
+*.lnp
+*.axf
+*.hex
+*.bin
+*.map
+*.scvd
+*.bak
+*.build_log.*
+*.htm
+
+# GCC / Makefile 构建产物
+build/
+*.o
+*.d
+*.elf
+
+# 编辑器与系统
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+
+# 本地工作日志（开发记录，不对外）
+.workbuddy/
