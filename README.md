@@ -17,10 +17,8 @@ pic/        原理图与制作照片
 
 ## 视频链接
 
-演示视频链接待补充。
-
-<!-- 视频发布后，将下面的 VIDEO_URL 替换为实际地址，并取消这一行的注释。 -->
-<!-- [观看演示视频](VIDEO_URL) -->
+- [抖音演示视频](https://www.douyin.com/user/self?modal_id=7719812582911102235)
+- [B 站演示视频](https://www.bilibili.com/video/BV1TmmUzHE14/)
 
 ## 原理图说明
 
